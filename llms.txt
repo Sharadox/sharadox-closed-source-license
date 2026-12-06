@@ -1,10 +1,10 @@
 # sharadox-closed-source-license
 
-> The Sharadox Closed Source License (Licença de Código Fechado Sharadox): the license of every client repository, used only by the client it is made for. Portuguese is the original and binding text; English is a translation for convenience.
+> The Sharadox Closed Source License (Licença de Código Fechado Sharadox): the license of every client repository: the client owns the copyright, Sharadox is always credited (the site's credit line and the source notice stay), and the source is not public. Portuguese is the original and binding text; English is a translation for convenience.
 
 This file describes the repository itself, for language models and agents.
 
 - Repository: https://github.com/Sharadox/sharadox-closed-source-license (Sharadox organization; main branch `index`, work on `<feature>.development` → `development` → `index`)
 - Agents: AGENTS.md (purpose, layout, commands, rules, how its specialist agent works); the workspace guide is https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md
 - Commands: pnpm install, pnpm verify
-- License: Sharadox Closed Source License (Licença de Código Fechado Sharadox) 0.1.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
+- License: Sharadox Closed Source License (Licença de Código Fechado Sharadox) 0.2.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
