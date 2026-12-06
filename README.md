@@ -1,10 +1,10 @@
 # Licença de Código Fechado Sharadox · Sharadox Closed Source License
 
-Versão 0.1.0 · Version 0.1.0
+Versão 0.2.0 · Version 0.2.0
 
-A licença da Sharadox para o trabalho feito para um cliente. O código-fonte não é público e só o cliente o pode utilizar, para os fins a que se destina, nos termos da licença e do contrato. Não é uma licença de código aberto: todos os direitos não expressamente concedidos estão reservados. É a licença de todos os repositórios de clientes.
+A licença da Sharadox para o trabalho feito para um cliente. Os direitos de autor pertencem ao cliente; a Sharadox é sempre identificada como autora do que fez: o crédito no sítio (normalmente o rodapé) e o aviso no `LICENSE.md` não podem ser removidos. O código-fonte não é público. Não é uma licença de código aberto. É a licença de todos os repositórios de clientes.
 
-Sharadox's license for work made for a client. The source code is not public and only the client may use it, for its intended purposes, on the terms of the license and the contract. It is not an open source license: all rights not expressly granted are reserved. It is the license of every client repository.
+Sharadox's license for work made for a client. The copyright belongs to the client; Sharadox is always credited as the author of what it made: the credit on the site (usually the footer) and the notice in `LICENSE.md` cannot be removed. The source code is not public. It is not an open source license. It is the license of every client repository.
 
 - [`source/license/portuguese.md`](source/license/portuguese.md) — texto original e vinculativo (português)
 - [`source/license/english.md`](source/license/english.md) — English translation, for convenience only
@@ -26,8 +26,9 @@ source/license/english.md     a tradução · the translation
 O aviso, no `LICENSE.md` · The notice, in `LICENSE.md`:
 
 ```
-Direitos de autor © <ano> <titular>. Todos os direitos reservados.
-Licenciado a <cliente> ao abrigo da Licença de Código Fechado Sharadox, versão 0.1.0.
+Direitos de autor © <ano> <cliente>. Todos os direitos reservados.
+Feito por Micael Pires (Sharadox), cujo crédito não pode ser removido.
+Regido pela Licença de Código Fechado Sharadox, versão 0.2.0.
 https://github.com/Sharadox/sharadox-closed-source-license
 ```
 
